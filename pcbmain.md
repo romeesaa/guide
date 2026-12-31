@@ -9,29 +9,29 @@ what the connections are going to look like so instead of jumping right in by pl
 # power 
 let's start with power because our robot needs it to work.
 
-a barrel jack is basically a power input port that allows our robot to connect to external power supply
+a **barrel jack** is basically a power input port that allows our robot to connect to external power supply
 
-a MOSFET is a high-speed switch that can turn off and on quickly and gives us protection against reverse polarity (which is just when you connect the components to the wrong battery terminals this helps us save our stuff from literally frying)
+a **MOSFET** is a high-speed switch that can turn off and on quickly and gives us protection against reverse polarity (which is just when you connect the components to the wrong battery terminals this helps us save our stuff from literally frying)
 
-a latching DPDT is a switch that stays in the state you toggle it in. if you turn it on it stays on and if you turn it off it stays off and thats pretty much it.
+a **latching DPDT** is a switch that stays in the state you toggle it in. if you turn it on it stays on and if you turn it off it stays off and thats pretty much it.
 
- drok buck module converts high input dc voltage  efficiently to a regulated DC output voltage
+a **drok buck module**converts high input dc voltage  efficiently to a regulated DC output voltage
 
 we need to do all this to avoid frying our parts which need a regulated and fixed voltage. 
 
-#motor drivers
-motor driver is a translator between the pico and our motors. our Pico gives instructions to the driver and they pass it on to the motors. 
+# motor drivers
+**motor driver is a translator between the pico and our motors. our Pico gives instructions to the driver and they pass it on to the motors.**
 (we need these because motors need high voltage where as pico needs low voltage therefore a direct connection isnt feasible) our motor drivers take the low voltage instructions from the pico and convert it to high voltage for the motors.
 
 we use labels to keep our schematic neat and easy to read  and to connect parts across different pages or spots
 # imu
-ok now the imu which is nothing more than a sensor that measures how the robot is moving and booming and having fun!
+**ok now the imu which is nothing more than a sensor that measures how the robot is moving and booming and having fun!**
 
 it comprises of many different sensors which can measure change in acceleration and angular velocity (how the object is rotating against a fixed point).
 
-it makes use of I2C which is way of communication — which uses two wires to transmit data.
+**it makes use of I2C which is way of communication — which uses two wires to transmit data.**
 
-SDA writes and reads the data and the SCL makes sure everything is synchronized. 
+**SDA writes and reads the data and the SCL makes sure everything is synchronized.** 
 
 # Raspberry Pi
 now the Raspberry Pi, arguably the thing keeping everything intact. it communicates with the imu and motor drives and is the thing we can write our firmware on to make our robot move!! 
