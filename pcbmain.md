@@ -40,3 +40,20 @@ ok so what are GPIO pins? they are general purpose pins that can be programmed t
 
 now just connect everything as shown in the image and your done with the schematic. 
 good job! I am proud of you.
+
+
+# designing the board shape!
+* make sure you are on the edge cuts layer when designing your board.
+* <img width="207" height="510" alt="Screenshot 2026-12-31 at 12 07 36 AM" src="https://github.com/user-attachments/assets/67fd6033-a81d-40d2-858a-cf4ce9fe0fdd" />
+* then basically use this little tool to design your board shape
+* <img width="367" height="518" alt="Screenshot 2026-12-31 at 9 37 07 PM" src="https://github.com/user-attachments/assets/2a66605c-684a-4f27-8efa-523a2e14df66" />
+* just copy the board shape and then you should have something like this
+* <img width="891" height="525" alt="Screenshot 2026-12-31 at 12 10 26 AM" src="https://github.com/user-attachments/assets/474fd744-a0d8-48ef-8f63-c132093a911a" />
+
+* go to view and then check out your board shape in 3d view, if you did everything correctly it should show up like this!! * <img width="871" height="582" alt="Screenshot 2026-12-31 at 12 10 44 AM" src="https://github.com/user-attachments/assets/62a1307e-5eb5-4f01-a430-723ccafab4cb" />
+
+
+
+
+
+
