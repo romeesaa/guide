@@ -1,5 +1,5 @@
 # what is a pcb? 
-pcb is a printed circuit board — it's a compact way to put all our parts together and make things a bit easier for us. we can solider all the parts together on a singular board 
+pcb is a printed circuit board — it's a compact way to put all our parts together and make things a bit easier for us. we can solder all the parts together on a singular board 
 instead of having to deal with messy wiring, pcb’s also take less space and are light weight so yeah, let's start with making our pcb board.
 
 # schematic
@@ -11,7 +11,7 @@ let's start with power because our robot needs it to work.
 
 a barrel jack is basically a power input port that allows our robot to connect to external power supply
 
-a mofset is a high-speed switch that can turn off and on quickly and gives us protection against reverse polarity (which is just when you connect the components to the wrong battery terminals this helps us save our stuff from literally frying)
+a MOSFET is a high-speed switch that can turn off and on quickly and gives us protection against reverse polarity (which is just when you connect the components to the wrong battery terminals this helps us save our stuff from literally frying)
 
 a latching DPDT is a switch that stays in the state you toggle it in. if you turn it on it stays on and if you turn it off it stays off and thats pretty much it.
 
@@ -19,8 +19,8 @@ a latching DPDT is a switch that stays in the state you toggle it in. if you tur
 
 we need to do all this to avoid frying our parts which need a regulated and fixed voltage. 
 
-# motor driver
-Motor drives is a translator between the pico and our motors. our Pico gives instructions to the driver and they pass it on to the motors. 
+#motor drivers
+motor driver is a translator between the pico and our motors. our Pico gives instructions to the driver and they pass it on to the motors. 
 (we need these because motors need high voltage where as pico needs low voltage therefore a direct connection isnt feasible) our motor drivers take the low voltage instructions from the pico and convert it to high voltage for the motors.
 
 we use labels to keep our schematic neat and easy to read  and to connect parts across different pages or spots
@@ -39,11 +39,12 @@ now the Raspberry Pi, arguably the thing keeping everything intact. it communica
 ok so what are GPIO pins? they are general purpose pins that can be programmed to become either input or output pins. 
 
 now just connect everything as shown in the image and your done with the schematic. 
+
 good job! I am proud of you.
 
 
 # designing the board shape!
-* make sure you are on the edge cuts layer when designing your board.
+* make sure you are on the Edge.Cuts layer when designing your board.
 * <img width="207" height="510" alt="Screenshot 2026-12-31 at 12 07 36 AM" src="https://github.com/user-attachments/assets/67fd6033-a81d-40d2-858a-cf4ce9fe0fdd" />
 * then basically use this little tool to design your board shape
 * <img width="367" height="518" alt="Screenshot 2026-12-31 at 9 37 07 PM" src="https://github.com/user-attachments/assets/2a66605c-684a-4f27-8efa-523a2e14df66" />
